@@ -396,6 +396,18 @@
    "link_type": "Report",
    "show_arrow": 0,
    "type": "Link"
+  },
+  {
+   "child": 0,
+   "collapsible": 1,
+   "icon": "palette",
+   "indent": 0,
+   "keep_closed": 0,
+   "label": "Branding Settings",
+   "link_to": "Scholarship Branding Settings",
+   "link_type": "DocType",
+   "show_arrow": 0,
+   "type": "Link"
   }
  ],
  "modified": "2026-02-13 16:22:30.283135",
